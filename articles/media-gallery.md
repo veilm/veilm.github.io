@@ -183,7 +183,7 @@ I'll give a few subjective exemplars of each series/composer, but it's obviously
 		- mfw I'm still a normie after all
 	- [InstrumentManiac: Balatro Theme](https://www.youtube.com/watch?v=Kx0jTGd7urs)
 	- [ああああ: carnation](https://www.youtube.com/watch?v=VD13tT9abKI)
-	- [Memento: nonoc](https://www.youtube.com/watch?v=jfvB3DPJ4FU)
+	- [nonoc: Memento](https://www.youtube.com/watch?v=jfvB3DPJ4FU)
 	- [Jean-Michel Jarre: Oxygene, Pt. 1](https://www.youtube.com/watch?v=7sVJJ5WCf3M)
 	- [Hanasakuya: Mujun no Tsuki](https://www.youtube.com/watch?v=umDMFmRIaoU)
 		- I found this from AnikiRip's post. I can't understand most of the lyrics but something about the tone feels significant
