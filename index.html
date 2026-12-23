@@ -13,9 +13,7 @@
 	<link rel="stylesheet" href="/static/index.css">
 </head>
 <body>
-	<canvas id="snow"></canvas>
-	
-	<div class="main-content">
+	<div class="page home">
 		<h1>⬥ Michael Skyba</h1>
 		<hr>
 		
@@ -27,7 +25,7 @@
 				alt="GPT-4's abstract art"
 			>
 			<label for="art">
-				(<a href="#" onclick="refreshArt(event)">Dynamic</a>) Abstract line art, beautifully designed by GPT-4
+				(<a href="#" data-refresh-art>Dynamic</a>) Abstract line art, beautifully designed by GPT-4
 			</label>
 		</div>
 
@@ -73,14 +71,6 @@
 	</main>
 	</div>
 
-	<script src="/static/snow.js"></script>
-	<script>
-	function refreshArt(event) {
-		event.preventDefault();
-		const img = document.getElementById('art');
-		const currentSrc = img.src;
-		img.src = currentSrc.split('?')[0] + '?t=' + Date.now();
-	}
-	</script>
+	<script type="module" src="/static/site.js"></script>
 </body>
 </html>

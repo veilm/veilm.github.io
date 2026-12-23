@@ -1,7 +1,19 @@
 /* Personal modifications */
+/* sakura styles <body> as the column of text. Here the column is .page, so that
+   the snow can fill the window and the camera can move the page (site.js). */
 body {
-	margin-top: 70px;
-	margin-bottom: 70px;
+	max-width: none;
+	margin: 0;
+	padding: 0;
+	overflow-x: hidden;
+}
+
+.page {
+	position: relative;
+	box-sizing: content-box;
+	max-width: 40em;
+	margin: 70px auto;
+	padding: 13px;
 }
 
 a img.social {
@@ -16,16 +28,56 @@ li {
 	margin-bottom: 0.2em;
 }
 
-canvas#snow {
+/* The snow: one canvas behind the page, one in front. 100lvh, so a phone's
+   address bar sliding away does not resize it. */
+canvas.snow {
 	position: fixed;
 	top: 0;
 	left: 0;
 	width: 100%;
-	height: 100%;
+	height: 100vh;
+	height: 100lvh;
 	pointer-events: none;
 }
 
-.main-content {
+canvas.snow.back {
+	z-index: 0;
+}
+
+canvas.snow.front {
+	z-index: 2;
+}
+
+.plane {
 	position: relative;
+	overflow-x: clip;
 	z-index: 1;
+	display: flow-root;
+}
+
+.plane.flying {
+	position: fixed;
+	left: 0;
+	width: 100%;
+	overflow: hidden;
+	will-change: transform, opacity;
+	pointer-events: none;
+}
+
+h1:focus {
+	outline: none;
+}
+
+.ascii-art {
+	margin-top: 400px;
+	text-align: center;
+	background: none;
+	line-height: 1.4;
+}
+
+@media (max-width: 768px) {
+	.ascii-art {
+		font-size: 1rem;
+		margin-top: 200px;
+	}
 }

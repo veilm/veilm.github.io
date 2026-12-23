@@ -23,7 +23,12 @@ def parse_frontmatter(content):
 
 
 def is_private(meta):
-    """Return True when frontmatter marks an article as private."""
+    """Return True when frontmatter marks an article as private.
+
+    This only skips the page: anything in articles/ is still deployed, the .md
+    included. To keep an article off the site, put it in .github/private-articles/
+    (the Pages deploy step leaves out .github).
+    """
     value = str(meta.get("private", "")).strip().lower()
     return value in {"true", "1", "yes", "on"}
 
