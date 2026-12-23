@@ -189,23 +189,22 @@ deck files are in plaintext rather than a complicated format.</p>
 <h2>File Organization</h2>
 <p>I like to keep a separate directory for each deck, which can contain any other
 files that the deck might use (usually images):</p>
-<div class="codehilite"><pre><span></span><code>~/decks<span class="w"> </span>$<span class="w"> </span><span class="nb">pwd</span>
+<pre><code class="language-sh">~/decks $ pwd
 /home/michael/decks
-~/decks<span class="w"> </span>$<span class="w"> </span>tree
+~/decks $ tree
 .
-<span class="p">|</span>--<span class="w"> </span>flags
-<span class="p">|</span><span class="w">   </span><span class="p">|</span>--<span class="w"> </span>australia.png
-<span class="p">|</span><span class="w">   </span><span class="p">|</span>--<span class="w"> </span>canada.png
-<span class="p">|</span><span class="w">   </span><span class="sb">`</span>--<span class="w"> </span>deck
-<span class="p">|</span>--<span class="w"> </span>hook
-<span class="p">|</span>--<span class="w"> </span>japanese-hiragana
-<span class="p">|</span><span class="w">   </span><span class="sb">`</span>--<span class="w"> </span>deck
-<span class="sb">`</span>--<span class="w"> </span>japanese-katakana
-<span class="sb">`</span>--<span class="w"> </span>deck
+|-- flags
+|   |-- australia.png
+|   |-- canada.png
+|   `-- deck
+|-- hook
+|-- japanese-hiragana
+|   `-- deck
+`-- japanese-katakana
+    `-- deck
 
-<span class="m">3</span><span class="w"> </span>directories,<span class="w"> </span><span class="m">6</span><span class="w"> </span>files
-</code></pre></div>
-
+3 directories, 6 files
+</code></pre>
 <ul>
 <li>I have a &ldquo;decks&rdquo; directory</li>
 <li>Each deck has its own directory inside &ldquo;decks&rdquo;</li>

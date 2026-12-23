@@ -231,7 +231,7 @@ files that the deck might use (usually images):
 |-- japanese-hiragana
 |   `-- deck
 `-- japanese-katakana
-`-- deck
+    `-- deck
 
 3 directories, 6 files
 ```

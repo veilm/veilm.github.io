@@ -24,23 +24,20 @@ able to get Chapter 1 working on Linux. I will assume you&rsquo;re running Arch.
 <h4>1. Download the .exe</h4>
 <p>This would be from <a href="https://deltarune.com/">Deltarune&rsquo;s website</a>.</p>
 <h4>2. Install Wine and libstrangle</h4>
-<div class="codehilite"><pre><span></span><code>su<span class="w"> </span>-c<span class="w"> </span><span class="s2">&quot;pacman -S wine&quot;</span>
-git<span class="w"> </span>clone<span class="w"> </span>https://aur.archlinux.org/libstrangle-git.git
-<span class="nb">cd</span><span class="w"> </span>libstrangle-git
-makepkg<span class="w"> </span>-sirc
-</code></pre></div>
-
+<pre><code class="language-sh">su -c &quot;pacman -S wine&quot;
+git clone https://aur.archlinux.org/libstrangle-git.git
+cd libstrangle-git
+makepkg -sirc
+</code></pre>
 <h4>3. Install Deltarune as if you were on Windows using Wine</h4>
-<div class="codehilite"><pre><span></span><code>wine<span class="w"> </span>SURVEY_PROGRAM_WINDOWS_ENGLISH.exe
-</code></pre></div>
-
+<pre><code class="language-sh">wine SURVEY_PROGRAM_WINDOWS_ENGLISH.exe
+</code></pre>
 <p>For me, it stopped writing new text after a couple of minutes, at which point I
 killed it with ^C. I guess it finishes installing but doesn&rsquo;t quit Wine?</p>
 <h4>4. Run Deltarune using strangle:</h4>
-<div class="codehilite"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span><span class="s2">&quot;</span><span class="nv">$HOME</span><span class="s2">/.wine/drive_c/Program Files (x86)/SURVEY_PROGRAM&quot;</span>
-strangle<span class="w"> </span><span class="m">30</span><span class="w"> </span>wine<span class="w"> </span>DELTARUNE.exe
-</code></pre></div>
-
+<pre><code class="language-sh">cd &quot;$HOME/.wine/drive_c/Program Files (x86)/SURVEY_PROGRAM&quot;
+strangle 30 wine DELTARUNE.exe
+</code></pre>
 <p>That&rsquo;s it, it should work now. Using Wine on its own without libstrangle won&rsquo;t
 work (extreme framerate issues). Feel free to try it if you don&rsquo;t believe me.</p>
 <h3>Update: 2021-09-17-20-50</h3>

@@ -24,21 +24,18 @@ not. I thought it could be beneficial if I compiled a list of steps:</p>
 <h5>1. Become root: <code>su</code></h5>
 <h5>2. Make an initial wpa_supplicant configuration</h5>
 <p>Create <code>/etc/wpa_supplicant/wpa_supplicant.conf</code> with the following lines:</p>
-<div class="codehilite"><pre><span></span><code>ctrl_interface=/run/wpa_supplicant
+<pre><code>ctrl_interface=/run/wpa_supplicant
 update_config=1
-</code></pre></div>
-
+</code></pre>
 <h5>3. Make sure rfkill isn&rsquo;t active</h5>
-<div class="codehilite"><pre><span></span><code>rfkill unblock wifi
-</code></pre></div>
-
+<pre><code>rfkill unblock wifi
+</code></pre>
 <h5>4. Start wpa_supplicant</h5>
-<div class="codehilite"><pre><span></span><code>wpa_supplicant -B -i wlan0 -c /etc/wpa_supplicant/wpa_supplicant.conf
-</code></pre></div>
-
+<pre><code>wpa_supplicant -B -i wlan0 -c /etc/wpa_supplicant/wpa_supplicant.conf
+</code></pre>
 <p>My device name was &lsquo;wlan0&rsquo;, but you should edit the command if yours is different.</p>
 <h5>5. Run wpa_cli</h5>
-<div class="codehilite"><pre><span></span><code>wpa_cli
+<pre><code>wpa_cli
 scan
 scan_results
 add_network
@@ -47,8 +44,7 @@ set_network 0 psk &quot;&lt;the password of your wifi network&gt;&quot;
 enable_network 0
 save_config
 quit
-</code></pre></div>
-
+</code></pre>
 <p>Of course, this could be significantly more complicated depending on what kind
 of security your network is using.</p>
 <h5>6. Start dhcpcd: <code>dhcpcd</code></h5>

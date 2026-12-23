@@ -80,34 +80,29 @@ become particularly relevant. However, because I like to occasionally create
 important to me.</p>
 <p>Some things don&rsquo;t change much. For example, consider the recording of microphone
 input along with the desktop video. With ALSA, you could use something like</p>
-<div class="codehilite"><pre><span></span><code>ffmpeg<span class="w"> </span>-y<span class="w"> </span>-f<span class="w"> </span>x11grab<span class="w"> </span>-r<span class="w"> </span><span class="m">30</span><span class="w"> </span>-s<span class="w"> </span>1366x768<span class="w"> </span>-i<span class="w"> </span>:0.0<span class="w"> </span>-f<span class="w"> </span>alsa<span class="w"> </span>-i<span class="w"> </span>default<span class="w"> </span>~/screen.mp4
-</code></pre></div>
-
+<pre><code class="language-sh">ffmpeg -y -f x11grab -r 30 -s 1366x768 -i :0.0 -f alsa -i default ~/screen.mp4
+</code></pre>
 <p>and with PulseAudio, you could use something like</p>
-<div class="codehilite"><pre><span></span><code>ffmpeg<span class="w"> </span>-y<span class="w"> </span>-f<span class="w"> </span>x11grab<span class="w"> </span>-r<span class="w"> </span><span class="m">30</span><span class="w"> </span>-s<span class="w"> </span>1366x768<span class="w"> </span>-i<span class="w"> </span>:0.0<span class="w"> </span>-f<span class="w"> </span>pulse<span class="w"> </span>-i<span class="w"> </span>default<span class="w"> </span>~/screen.mp4
-</code></pre></div>
-
+<pre><code class="language-sh">ffmpeg -y -f x11grab -r 30 -s 1366x768 -i :0.0 -f pulse -i default ~/screen.mp4
+</code></pre>
 <p>(The options I&rsquo;m showing are adjusted to my system.) Not much stress, right? But
 then, consider another scenario: capturing the screen like before, but this time
 taking the desktop audio instead of the microphone input.</p>
 <p>On PulseAudio, you spend thirty seconds reading the documentation and settle on</p>
-<div class="codehilite"><pre><span></span><code>ffmpeg<span class="w"> </span>-y<span class="w"> </span>-s<span class="w"> </span>1366x768<span class="w"> </span>-f<span class="w"> </span>x11grab<span class="w"> </span>-i<span class="w"> </span>:0.0<span class="w"> </span>-f<span class="w"> </span>pulse<span class="w"> </span>-i<span class="w"> </span>&lt;monitor<span class="w"> </span>id&gt;<span class="w"> </span>~/screen.mp4
-</code></pre></div>
-
+<pre><code class="language-sh">ffmpeg -y -s 1366x768 -f x11grab -i :0.0 -f pulse -i &lt;monitor id&gt; ~/screen.mp4
+</code></pre>
 <p>Just in case the monitor&rsquo;s ID changes, I decided to grep for it each time with</p>
-<div class="codehilite"><pre><span></span><code><span class="nv">num</span><span class="o">=</span><span class="k">$(</span>pactl<span class="w"> </span>list<span class="w"> </span>short<span class="w"> </span>sources<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>monitor<span class="k">)</span>
-<span class="nv">num</span><span class="o">=</span><span class="si">${</span><span class="nv">num</span><span class="p">%% *</span><span class="si">}</span>
-</code></pre></div>
-
+<pre><code class="language-sh">num=$(pactl list short sources | grep monitor)
+num=${num%% *}
+</code></pre>
 <p>Pretty sensible. What about ALSA? Judging from the <a href="https://trac.ffmpeg.org/wiki/Capture/ALSA">ffmpeg wiki
 article</a>, the standard way to do this
 would be</p>
-<div class="codehilite"><pre><span></span><code>ssu<span class="w"> </span>modprobe<span class="w"> </span>snd-aloop<span class="w"> </span><span class="nv">pcm_substreams</span><span class="o">=</span><span class="m">1</span>
-<span class="nb">echo</span><span class="w"> </span><span class="s1">&#39;pcm.!default { type plug slave.pcm &quot;hw:Loopback,0,0&quot; }&#39;</span><span class="w"> </span>&gt;<span class="w"> </span>~/.asoundrc
-ffmpeg<span class="w"> </span>-loglevel<span class="w"> </span>quiet<span class="w"> </span>-s<span class="w"> </span>1366x768<span class="w"> </span>-f<span class="w"> </span>x11grab<span class="w"> </span>-i<span class="w"> </span>:0.0<span class="w"> </span>-f<span class="w"> </span>alsa<span class="w"> </span>-i<span class="w"> </span>hw:Loopback,1,0<span class="w"> </span>~/screen.mp4
-rm<span class="w"> </span>~/.asoundrc
-</code></pre></div>
-
+<pre><code class="language-sh">ssu modprobe snd-aloop pcm_substreams=1
+echo 'pcm.!default { type plug slave.pcm &quot;hw:Loopback,0,0&quot; }' &gt; ~/.asoundrc
+ffmpeg -loglevel quiet -s 1366x768 -f x11grab -i :0.0 -f alsa -i hw:Loopback,1,0 ~/screen.mp4
+rm ~/.asoundrc
+</code></pre>
 <p>Why does the user have to do that? Besides the shock, this solution stops all
 playback to your original output device. Getting it to go to both takes an even
 more complex asoundrc configuration. Additionally, you&rsquo;re now stuck with an

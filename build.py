@@ -53,10 +53,10 @@ def build_article(md_path, template):
 
     meta, md_content = parse_frontmatter(content)
 
-    # Convert markdown to HTML with smart quotes
-    html_content = markdown.markdown(
-        md_content, extensions=["extra", "codehilite", "smarty"]
-    )
+    # Convert markdown to HTML with smart quotes. No codehilite: it uses Pygments
+    # only if that happens to be installed, so the output changed from machine to
+    # machine, and our CSS never coloured its spans anyway.
+    html_content = markdown.markdown(md_content, extensions=["extra", "smarty"])
 
     # Build the HTML page
     html = template.replace("{{ title }}", meta.get("title", "Untitled"))

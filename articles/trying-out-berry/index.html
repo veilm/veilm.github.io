@@ -50,12 +50,11 @@ run <code>bard</code> or something similar and then call xsetroot as I was used 
 Instead, lemonbar uses standard input. For example, you could run <code>echo test |
 lemonbar -p</code> to set the bar to the word &ldquo;test&rdquo;. Here&rsquo;s what I came up with for
 replicating my xsetroot workflow:</p>
-<div class="codehilite"><pre><span></span><code><span class="c1"># Init</span>
-rm<span class="w"> </span>-f<span class="w"> </span><span class="nv">$XDG_DATA_HOME</span>/statusbar
-touch<span class="w"> </span><span class="nv">$XDG_DATA_HOME</span>/statusbar
-tail<span class="w"> </span>-f<span class="w"> </span><span class="nv">$XDG_DATA_HOME</span>/statusbar<span class="w"> </span><span class="p">|</span><span class="w"> </span>lemonbar<span class="w"> </span>-g<span class="w"> </span>x25+0+0<span class="w"> </span>-f<span class="w"> </span><span class="s2">&quot;Noto Sans JP Medium&quot;</span><span class="w"> </span>-p<span class="w"> </span><span class="p">&amp;</span>
-</code></pre></div>
-
+<pre><code class="language-sh"># Init
+rm -f $XDG_DATA_HOME/statusbar
+touch $XDG_DATA_HOME/statusbar
+tail -f $XDG_DATA_HOME/statusbar | lemonbar -g x25+0+0 -f &quot;Noto Sans JP Medium&quot; -p &amp;
+</code></pre>
 <p>Then, inside cron, my battery script runs
 <code>echo "%{c}$(date)%{c}" &gt;&gt; $XDG_DATA_HOME/statusbar</code>.</p>
 <p>This isn&rsquo;t literally how it works, because I don&rsquo;t just want the date in
