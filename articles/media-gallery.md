@@ -7,7 +7,7 @@ Here is an informal, unstructured list of some various forms of media I've found
 interesting or meaningful. (Feel free to [@ me](https://x.com/mislocating) if
 you have suggestions you think may align with my space of preferences.)
 
-Last updated: August 14, 2025
+Last updated: December 24, 2026
 
 ## Music
 I'll give a few subjective exemplars of each series/composer, but it's obviously a non-exhaustive list in both dimensions.
@@ -205,12 +205,8 @@ In order of when I experienced them, ascending:
 	- Sekiro: Shadows Die Twice
 - Danganronpa
 	- Especially 2: Goodbye Despair, and the 絶望編 anime
-	- *Me, lie? That's outrageous! There's no way someone like me could ever lie to you guys!*
 	- *I think... somewhere deep in my heart... I was probably hoping to find someone who would stop my evil deeds.*
 		- *...Well, I bet if that really was my reason, at least some of you would feel sorry for me.*
-	- *I see... Well, there's no way I'd expect you to remember it. A worthless talent for a worthless human...*
 	- *That's right... I'm so incompetent that I couldn't even grab the knife...*
-	- *I've offered to help so many times... but the killer this time didn't discuss their plan with me at all...*
-	- *... ... ... Oh. Am I allowed to speak? Heh, I'm so happy I'm getting goosebumps! Everyone actually needs help from scum like me!*
-	- *It's lonely watching someone I admire reach the limits of their hope. It kind of feels like a broken dream...*
-- Hollow Knight
+- Hollow Knight + Silksong
+- Lies of P
