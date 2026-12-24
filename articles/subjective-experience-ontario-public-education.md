@@ -3,6 +3,27 @@ title: "Subjective Experience of Ontario Public Education"
 date: 2024-07-18T19:12:37-04:00
 ---
 
+> **2026-12-24 update/clarification:**
+>
+> you can infer this pretty easily from the tone but the person I was back when
+> I wrote this was a bitter weak-willed low-agency coward crybaby loser etc etc
+> who didn't want to take responsibility for his life. of course even the
+> slightest problem seems overwhelmingly obtrusive and difficult if you don't
+> actually decide to solve it! so this article is cringe and embarrassing in
+> many ways but I'm confident that it doesn't represent my current self anymore
+>
+> it's obviously objectively true that public education is useless or worse in
+> terms of learning but both in elementary and high school there are people I
+> was glad to have met that I would never have stumbled into otherwise
+>
+> for that reason, if I was going to be in ontario, imo it's fairly reasonable
+> to attend school and build relationships with peers as long as I'm doing the
+> minimum coursework necessary to get 50% (which would take prob <=5% of the
+> effort it took for me to get 98). if you have no interest in staying in
+> ontario and you expect to make friends elsewhere then you can just drop out
+> and join a company as part of immigration to some other country, something in
+> the ballpark of Leopold or Gabriel
+
 ### Preface
 
 A few weeks ago now, I finished my twelfth year of public education, and
@@ -149,13 +170,13 @@ way to the [Metro](https://en.wikipedia.org/wiki/Metro_Inc.) in the nearby plaza
 Relatedly, almost every school assembly starts and ends with the vice principal
 devising new strategies to deter students from their favourite ritual: showing
 up late to class, asking the teacher to use the washroom, and then spending the
-rest of the period vaping with their friends around the stalls. It never seems
+rest of the period vaping with their fellows around the stalls. It never seems
 to work, though; it's still common to see these large groups enter the washroom
 together, and thirty minutes later, for an irritated teacher to storm in ("Out!
 _Now!_").
 
 My guess is that a large minority (~30%?) of students regularly consumed
-recreational drugs. My few ~acquaintances were not the type to be interested, so
+recreational drugs. My few friends were not the type to be interested, so
 I lack solid, empirical evidence on this. Yet I have overheard otherwise
 seemingly normal people casually admit to, for example, having smoked cannabis
 while skipping their previous class.

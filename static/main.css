@@ -64,6 +64,12 @@ canvas.snow.front {
 	pointer-events: none;
 }
 
+/* sakura gives quoted paragraphs no margin, so several would run together
+ * (an image already brings its own) */
+blockquote p:not(:has(img)) + p {
+	margin-top: 1.25rem;
+}
+
 h1:focus {
 	outline: none;
 }
