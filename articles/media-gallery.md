@@ -32,7 +32,6 @@ I'll give a few subjective exemplars of each series/composer, but it's obviously
 	- [boss battle in a french cat cafe](https://www.youtube.com/watch?v=Sxnqn4qUkGM)
 	- [meowsynth unlocked a new violin power for me](https://www.youtube.com/watch?v=QToLD3cc8U0) (and [x post](https://x.com/mislocating/status/2021733850422956118))
 	- [pov you cant find the exit to the cat cafe](https://www.youtube.com/watch?v=AUL0vAXVQ9c)
-- **AcuticNotes**
 - **ALI PROJECT**
 	- [わが﨟たし悪の華](https://www.youtube.com/watch?v=52MyfphGa5M)
 		- I love the [associated
@@ -54,6 +53,10 @@ I'll give a few subjective exemplars of each series/composer, but it's obviously
 	- [SORAMIMI](https://www.youtube.com/watch?v=Yjtk7h7GcXQ)
 	- [Yours](https://www.youtube.com/watch?v=6FmbgmikG2c)
 	- [Ave Maria](https://www.youtube.com/watch?v=5mMcqffyqhM)
+- **xi**
+	- [Beatrice](https://www.youtube.com/watch?v=eGgm7tzH3Mc)
+	- [Zauberkugel](https://www.youtube.com/watch?v=eMa_eiek7y4)
+	- [Another Halcyon](https://diversesystem.bandcamp.com/track/another-halcyon)
 - **ZUN**
 	- [東方鈴奈庵 判読眼のビブロフィリア](https://www.youtube.com/watch?v=S2FDoTlHzrM)
 	- [Occult à la Carte](https://www.youtube.com/watch?v=N8KqjutY8UI)
@@ -90,14 +93,9 @@ I'll give a few subjective exemplars of each series/composer, but it's obviously
 - **Umineko**
 	- [薔薇](https://www.youtube.com/watch?v=tPIxN7byEEw)
 	- [7 weights](https://www.youtube.com/watch?v=QSJVvftCR64)
-		- Likely my favourite piece of music of all time, yet I've only
-		experienced it out of context. When I play Umineko in the future, I
-		dearly hope it lives up to my impossible expectations.
-		- "When I play" - that is, hopefully before dying in the Nearian
-		bioterrorism riots. Is it better to purchase it today, to aim to
-		experience beauty in the time I have left...? Or is my fate sufficiently
-		variable that scrambling for resources will be of higher net utility? If
-		only I had the wisdom to DM in absence of neuroticism...
+		- likely my favourite piece of music of all time, yet I've only
+		experienced it out of context. hopefully whatever scene(s) using it will
+		live up to my expectations once I read Umineko in the future
 - **Jujutsu Kaisen**
 	- [Arrogance](https://www.youtube.com/watch?v=MjW5jgYnApc)
 	- [逆夢](https://www.youtube.com/watch?v=M6gcoDN9jBc)
