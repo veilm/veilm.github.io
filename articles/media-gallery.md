@@ -7,11 +7,32 @@ Here is an informal, unstructured list of some various forms of media I've found
 interesting or meaningful. (Feel free to [@ me](https://x.com/mislocating) if
 you have suggestions you think may align with my space of preferences.)
 
-Last updated: December 24, 2026
+Last updated: December 29, 2026
 
 ## Music
 I'll give a few subjective exemplars of each series/composer, but it's obviously a non-exhaustive list in both dimensions.
 
+- **[Feryquitous](https://feryquitous.bandcamp.com/)**
+	- [Percel of MAGENTA](https://www.youtube.com/watch?v=FIcQNmAGIC4)
+	- [Iweleth](https://www.youtube.com/watch?v=Idg9j9pcv50)
+	- [窓](https://www.youtube.com/watch?v=p79ZOKNnUZo)
+	- [閃耀 / Feryquitous × 可不](https://www.youtube.com/watch?v=uQPXMTK6cG4)
+	- [Kshalla](https://www.youtube.com/watch?v=O2s4bN5qv3o)
+	- [Bascor-四戒- (Vo.藍月なくる)](https://www.youtube.com/watch?v=Ro40Oxah15M)
+	- [Quon Extend](https://www.youtube.com/watch?v=ruhWr1Mna_8)
+	- [新天蓋](https://www.youtube.com/watch?v=NAIULE5LYEk)
+	- [ft. Sennzai: 緋の青](https://www.youtube.com/watch?v=bdUzA32up7U)
+- **AZALI**
+	- [tiny sand rat (battle)](https://www.youtube.com/watch?v=yt-5cn6CH4c)
+	- [because one day ill forget it all](https://www.youtube.com/watch?v=TPM4Cz85d_8)
+	- [accordion to all known laws of music](https://www.youtube.com/watch?v=sIlsVXsHPgw)
+	- [BOSS BATTLE IN THE DESERT HIGHLANDS](https://www.youtube.com/watch?v=uT_BrNxQaLE)
+	- [battle in the city of shattered glass](https://www.youtube.com/watch?v=5eSZdulBXbo)
+	- [MECHANICAL GOD](https://www.youtube.com/watch?v=v35imYtQqCo)
+	- [boss battle in a french cat cafe](https://www.youtube.com/watch?v=Sxnqn4qUkGM)
+	- [meowsynth unlocked a new violin power for me](https://www.youtube.com/watch?v=QToLD3cc8U0) (and [x post](https://x.com/mislocating/status/2021733850422956118))
+	- [pov you cant find the exit to the cat cafe](https://www.youtube.com/watch?v=AUL0vAXVQ9c)
+- **AcuticNotes**
 - **ALI PROJECT**
 	- [わが﨟たし悪の華](https://www.youtube.com/watch?v=52MyfphGa5M)
 		- I love the [associated
@@ -27,27 +48,6 @@ I'll give a few subjective exemplars of each series/composer, but it's obviously
 	- [un tableau blanc ～絵画旅行～](https://www.youtube.com/watch?v=Xj3rdVJdXF8)
 	- [Aru Natsu No Gogo](https://www.youtube.com/watch?v=WGnldAPaJtM)
 	- [Magritte et Georgette](https://www.youtube.com/watch?v=N-QigNAjwiA)
-- **[Feryquitous](https://feryquitous.bandcamp.com/)**
-	- [Percel of MAGENTA](https://www.youtube.com/watch?v=FIcQNmAGIC4)
-	- [Iweleth](https://www.youtube.com/watch?v=Idg9j9pcv50)
-	- [窓](https://www.youtube.com/watch?v=p79ZOKNnUZo)
-	- [閃耀 / Feryquitous × 可不](https://www.youtube.com/watch?v=uQPXMTK6cG4)
-	- [Kshalla](https://www.youtube.com/watch?v=O2s4bN5qv3o)
-	- [Bascor-四戒- (Vo.藍月なくる)](https://www.youtube.com/watch?v=Ro40Oxah15M)
-	- [Quon Extend](https://www.youtube.com/watch?v=ruhWr1Mna_8)
-	- [新天蓋](https://www.youtube.com/watch?v=NAIULE5LYEk)
-	- [ft. Sennzai: 緋の青](https://www.youtube.com/watch?v=bdUzA32up7U)
-- **AcuticNotes**
-- **AZALI**
-	- [tiny sand rat (battle)](https://www.youtube.com/watch?v=yt-5cn6CH4c)
-	- [because one day ill forget it all](https://www.youtube.com/watch?v=TPM4Cz85d_8)
-	- [accordion to all known laws of music](https://www.youtube.com/watch?v=sIlsVXsHPgw)
-	- [BOSS BATTLE IN THE DESERT HIGHLANDS](https://www.youtube.com/watch?v=uT_BrNxQaLE)
-	- [battle in the city of shattered glass](https://www.youtube.com/watch?v=5eSZdulBXbo)
-	- [MECHANICAL GOD](https://www.youtube.com/watch?v=v35imYtQqCo)
-	- [boss battle in a french cat cafe](https://www.youtube.com/watch?v=Sxnqn4qUkGM)
-	- [meowsynth unlocked a new violin power for me](https://www.youtube.com/watch?v=QToLD3cc8U0) (and [x post](https://x.com/mislocating/status/2021733850422956118))
-	- [pov you cant find the exit to the cat cafe](https://www.youtube.com/watch?v=AUL0vAXVQ9c)
 - **[Yuki Saito](https://en.wikipedia.org/wiki/Yuki_Saito_(actress))**
 	- [白い炎 (21st century ver. Instrumental)](https://www.youtube.com/watch?v=MOWZYrEqdqc)
 	- [朱い夢](https://www.youtube.com/watch?v=iMAuwHIoqQg)
